@@ -94,6 +94,39 @@ a:hover {
   border-color: var(--teal-soft);
 }
 
+/* App Store badge placeholder (header, top-right) — swap for the real
+   badge/link once the new iOS app is live. */
+.appstore-badge {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1px;
+  background: var(--navy);
+  color: #fff;
+  padding: 7px 16px;
+  border-radius: 10px;
+  opacity: 0.55;
+  cursor: default;
+  user-select: none;
+  line-height: 1.2;
+}
+
+.appstore-badge .appstore-eyebrow {
+  font-size: 0.62em;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #cdd8d6;
+}
+
+.appstore-badge .appstore-name {
+  font-size: 1em;
+  font-weight: 700;
+}
+
+footer.site-footer .footer-links a.footer-login {
+  font-weight: 600;
+}
+
 /* Card container used by legal/support pages */
 .container {
   max-width: 800px;
